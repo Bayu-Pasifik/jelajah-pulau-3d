@@ -25,7 +25,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Tampilkan satu diorama dengan pencahayaan sesuai `STYLE.md`
 - [x] Buat `useScrollProgress` (0-1)
 - [x] Buat `CameraRig` yang membaca checkpoint dan interpolasi dengan damping
-- [ ] Uji scroll satu destinasi: kamera masuk dan keluar tanpa patah
+- [x] Uji scroll satu destinasi: kamera masuk dan keluar tanpa patah
 - [ ] Loading screen dengan progress
 
 ## Fase 4 — Section dan konten
@@ -87,3 +87,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 3, scene:** Bromo tampil dengan cahaya hangat, bayangan PCF, fog, dan langit gradien. Bundle gzip: app 146 KB, three 187 KB.
 - **Fase 3, progress:** `src/hooks/useScrollProgress.ts` memakai ScrollTrigger dan mengembalikan ref 0-1 tanpa re-render React.
 - **Fase 3, kamera:** `CameraRig` membaca checkpoint dari `data/sections.ts`, easing `power2.inOut`, damping 0,1, lengkung naik, mundur otomatis di layar potret.
+- **Fase 3, uji scroll:** diuji di Chromium (desktop dan 390 x 844). Langkah kamera terbesar 0,077 m per 0,1% scroll (tanpa lompatan). Render berhenti saat diam dan jalan saat scroll. Belum diuji di HP asli.
