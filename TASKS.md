@@ -1,0 +1,73 @@
+# TASKS — Wisata 3D Scroll
+
+Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
+
+## Fase 0 — Persiapan
+- [ ] Siapkan konten placeholder: 5 destinasi, 3 paket, nomor WhatsApp uji
+- [ ] Tulis storyboard final (section, urutan destinasi, posisi kamera kasar)
+- [ ] Siapkan Blender + Blender MCP, uji koneksi dengan objek kubus sederhana
+- [ ] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
+
+## Fase 1 — Prototype modeling (M1)
+- [ ] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
+- [ ] Cek: Shade Smooth, tidak kotak-kotak, di bawah 15k segitiga
+- [ ] Export GLB + Draco, cek ukuran di bawah 1 MB
+- [ ] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
+
+## Fase 2 — Setup proyek
+- [ ] Inisialisasi Vite + React + TypeScript
+- [ ] Pasang three, @react-three/fiber, drei, gsap
+- [ ] Buat `tokens.css` dari `STYLE.md`
+- [ ] Buat `destinations.json` dengan struktur dari PRD dan tipe TypeScript-nya
+- [ ] Salin decoder Draco ke `public/draco/` dan konfigurasi loader
+
+## Fase 3 — Scene dan kamera
+- [ ] Tampilkan satu diorama dengan pencahayaan sesuai `STYLE.md`
+- [ ] Buat `useScrollProgress` (0-1)
+- [ ] Buat `CameraRig` yang membaca checkpoint dan interpolasi dengan damping
+- [ ] Uji scroll satu destinasi: kamera masuk dan keluar tanpa patah
+- [ ] Loading screen dengan progress
+
+## Fase 4 — Section dan konten
+- [ ] Hero + parallax mouse/gyro
+- [ ] Section peta utuh (titik lokasi menyala bergantian)
+- [ ] Section destinasi (pinned, teks stagger) membaca dari JSON
+- [ ] Section paket (horizontal scroll, kartu per paket)
+- [ ] Section CTA + tombol WhatsApp dengan pesan otomatis
+- [ ] Navigasi: progress indicator dan lompat ke destinasi
+
+## Fase 5 — Model lengkap (M2)
+- [ ] Buat diorama destinasi 2-5 dengan dasar pulau yang sama
+- [ ] Buat peta utama yang menyusun semua pulau
+- [ ] Export semua GLB, total di bawah 6 MB
+- [ ] Pasang semua model dan atur checkpoint kamera tiap destinasi
+
+## Fase 6 — Mobile dan performa (M3)
+- [ ] `useIsMobile` dan fallback: pixel ratio 1.5, bayangan dimatikan, partikel dikurangi
+- [ ] Uji pin + horizontal scroll di Android dan iOS Safari
+- [ ] Fallback tanpa WebGL (versi 2D statis)
+- [ ] Hormati `prefers-reduced-motion`
+- [ ] Optimasi: lazy load model, kompres gambar WebP, cek bundle
+- [ ] Lighthouse mobile: Performance minimal 70, Accessibility minimal 90
+
+## Fase 6b — Konten asli
+- [ ] Ganti teks, harga, dan foto dengan data asli
+- [ ] Pastikan foto milik sendiri atau berlisensi
+- [ ] Tambah meta SEO, Open Graph, favicon
+
+## Fase 7 — Deploy (M4)
+- [ ] `vite.config.ts` dengan `base: './'`
+- [ ] Siapkan `.htaccess` (gzip/brotli, cache, MIME `.glb`)
+- [ ] `npm run build`, upload isi `dist/` ke shared hosting
+- [ ] Uji di domain asli (desktop + HP)
+- [ ] Tulis README singkat: cara ganti konten dan model
+
+## Backlog (opsional)
+- [ ] Galeri foto per destinasi
+- [ ] Musik ambient opsional
+- [ ] Suasana waktu (pagi/sore) di peta
+- [ ] Versi bahasa Inggris
+- [ ] Ubah jadi template untuk klien lain (skrip ganti tema)
+
+## Catatan kerja
+<!-- Claude Code: tulis ringkasan singkat tiap task selesai di sini -->
