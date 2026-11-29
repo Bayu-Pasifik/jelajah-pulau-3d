@@ -3,7 +3,7 @@
 Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 
 ## Fase 0 — Persiapan
-- [ ] Siapkan konten placeholder: 5 destinasi, 3 paket, nomor WhatsApp uji
+- [x] Siapkan konten placeholder: 5 destinasi, 3 paket, nomor WhatsApp uji
 - [ ] Tulis storyboard final (section, urutan destinasi, posisi kamera kasar)
 - [ ] Siapkan Blender + Blender MCP, uji koneksi dengan objek kubus sederhana
 - [x] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
@@ -72,3 +72,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Catatan kerja
 <!-- Claude Code: tulis ringkasan singkat tiap task selesai di sini -->
 - **Fase 0, inisialisasi repo:** repo Git dibuat dan dihubungkan ke `Bayu-Pasifik/jelajah-pulau-3d` (branch `main`). `PRD.md`, `STYLE.md`, dan `TASKS.md` dipindahkan ke `docs/`.
+- **Fase 0, konten placeholder:** `src/data/destinations.json` berisi 5 destinasi Jawa Timur dan 3 paket. Harga, jam, dan nomor WhatsApp (`620000000000`, sengaja tidak valid) masih contoh.

@@ -1,0 +1,106 @@
+{
+  "site": {
+    "title": "Jelajah Pulau",
+    "tagline": "Liburan Jawa Timur, satu pulau demi satu pulau",
+    "whatsapp": "620000000000",
+    "whatsappMessage": "Halo, saya mau tanya {name} untuk [jumlah] orang tanggal [..]"
+  },
+  "destinations": [
+    {
+      "id": "bromo",
+      "name": "Gunung Bromo",
+      "headline": "Sunrise di atas awan",
+      "model": "models/island_bromo.glb",
+      "mapPosition": [-6, 0, 1],
+      "camera": { "position": [4, 3, 6], "target": [0, 0.8, 0] },
+      "description": "Lihat matahari terbit dari bukit pandang, lalu jalan di lautan pasir menuju bibir kawah.",
+      "duration": "6-8 jam",
+      "openHours": "24 jam",
+      "ticket": 35000,
+      "tags": ["sunrise", "trekking", "jeep"],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunung+Bromo"
+    },
+    {
+      "id": "jodipan",
+      "name": "Kampung Jodipan",
+      "headline": "Kampung penuh warna",
+      "model": "models/island_jodipan.glb",
+      "mapPosition": [-3, 0, -4],
+      "camera": { "position": [-4, 3.5, 5.5], "target": [0, 0.6, 0] },
+      "description": "Susuri gang berwarna di tepi sungai, mampir ke warung warga, dan bawa pulang banyak foto.",
+      "duration": "1-2 jam",
+      "openHours": "07.00-17.00",
+      "ticket": 5000,
+      "tags": ["foto", "budaya", "jalan kaki"],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kampung+Warna+Warni+Jodipan"
+    },
+    {
+      "id": "tumpak-sewu",
+      "name": "Air Terjun Tumpak Sewu",
+      "headline": "Tirai air raksasa",
+      "model": "models/island_tumpak_sewu.glb",
+      "mapPosition": [1, 0, 2],
+      "camera": { "position": [3, 2.5, 6.5], "target": [0, 1, 0] },
+      "description": "Turun ke dasar lembah, rasakan percikan air, dan pandang puluhan aliran jatuh berjajar.",
+      "duration": "3-4 jam",
+      "openHours": "07.00-16.00",
+      "ticket": 20000,
+      "tags": ["air terjun", "trekking", "alam"],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Tumpak+Sewu"
+    },
+    {
+      "id": "ijen",
+      "name": "Kawah Ijen",
+      "headline": "Danau hijau toska",
+      "model": "models/island_ijen.glb",
+      "mapPosition": [5, 0, -3],
+      "camera": { "position": [-3.5, 4, 5.5], "target": [0, 0.7, 0] },
+      "description": "Mendaki dini hari bersama pemandu, lalu sambut pagi di tepi kawah dengan danau toska.",
+      "duration": "5-6 jam",
+      "openHours": "02.00-12.00",
+      "ticket": 25000,
+      "tags": ["pendakian", "sunrise", "kawah"],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawah+Ijen"
+    },
+    {
+      "id": "pulau-merah",
+      "name": "Pantai Pulau Merah",
+      "headline": "Senja di pantai",
+      "model": "models/island_pulau_merah.glb",
+      "mapPosition": [7, 0, 2],
+      "camera": { "position": [4.5, 2.5, 5.5], "target": [0, 0.5, 0] },
+      "description": "Santai di pasir, coba selancar untuk pemula, lalu tunggu langit jingga di balik bukit.",
+      "duration": "3-5 jam",
+      "openHours": "06.00-18.00",
+      "ticket": 15000,
+      "tags": ["pantai", "selancar", "sunset"],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai+Pulau+Merah+Banyuwangi"
+    }
+  ],
+  "packages": [
+    {
+      "id": "paket-1-hari",
+      "name": "Paket 1 Hari",
+      "price": 450000,
+      "duration": "1 hari",
+      "includes": ["Transport", "Tiket masuk", "Pemandu"],
+      "destinations": ["bromo", "jodipan"]
+    },
+    {
+      "id": "paket-2-hari",
+      "name": "Paket 2 Hari",
+      "price": 1100000,
+      "duration": "2 hari 1 malam",
+      "includes": ["Transport", "Tiket masuk", "Pemandu", "Penginapan", "Sarapan"],
+      "destinations": ["bromo", "tumpak-sewu", "jodipan"]
+    },
+    {
+      "id": "paket-3-hari",
+      "name": "Paket 3 Hari",
+      "price": 1850000,
+      "duration": "3 hari 2 malam",
+      "includes": ["Transport", "Tiket masuk", "Pemandu", "Penginapan", "Makan 6 kali"],
+      "destinations": ["bromo", "tumpak-sewu", "ijen", "pulau-merah"]
+    }
+  ]
+}
