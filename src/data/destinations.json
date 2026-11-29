@@ -5,6 +5,9 @@
     "whatsapp": "620000000000",
     "whatsappMessage": "Halo, saya mau tanya {name} untuk [jumlah] orang tanggal [..]"
   },
+  "ui": {
+    "loading": "Menyiapkan pulau"
+  },
   "destinations": [
     {
       "id": "bromo",

@@ -41,8 +41,14 @@ export interface TourPackage {
   destinations: string[]
 }
 
+/** Interface labels, kept with the content so a re-skin can reword them. */
+export interface UiText {
+  loading: string
+}
+
 export interface Content {
   site: Site
+  ui: UiText
   destinations: Destination[]
   packages: TourPackage[]
 }

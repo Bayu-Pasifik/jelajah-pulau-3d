@@ -1,3 +1,4 @@
+import { LoadingScreen } from './components/LoadingScreen'
 import { content } from './data/content'
 import { buildSections } from './data/sections'
 import { Scene } from './three/Scene'
@@ -8,6 +9,7 @@ const SECTIONS = buildSections(content.destinations.slice(0, 1))
 export function App() {
   return (
     <>
+      <LoadingScreen />
       <Scene sections={SECTIONS} />
       <main>
         {SECTIONS.map((section) => (
