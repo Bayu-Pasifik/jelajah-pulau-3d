@@ -9,3 +9,4 @@ dist/
 Thumbs.db
 __pycache__/
 *.tsbuildinfo
+.playwright-mcp/

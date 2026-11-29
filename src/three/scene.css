@@ -1,0 +1,7 @@
+/* The canvas is transparent: this gradient is the sky. */
+.scene {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(var(--sky) 30%, var(--cream));
+  pointer-events: none;
+}

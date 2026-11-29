@@ -22,7 +22,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Salin decoder Draco ke `public/draco/` dan konfigurasi loader
 
 ## Fase 3 — Scene dan kamera
-- [ ] Tampilkan satu diorama dengan pencahayaan sesuai `STYLE.md`
+- [x] Tampilkan satu diorama dengan pencahayaan sesuai `STYLE.md`
 - [ ] Buat `useScrollProgress` (0-1)
 - [ ] Buat `CameraRig` yang membaca checkpoint dan interpolasi dengan damping
 - [ ] Uji scroll satu destinasi: kamera masuk dan keluar tanpa patah
@@ -84,3 +84,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 2, token:** `src/styles/tokens.css` dan `base.css`. Font di-host sendiri lewat `@fontsource-variable` agar IP pengunjung tidak terkirim ke Google (hanya file font, tanpa JS).
 - **Fase 2, tipe data:** `src/data/types.ts` dan `content.ts`. Build gagal bila ada field JSON yang hilang atau salah tipe. Tambahan dari PRD: `headline`, `mapPosition`, `whatsappMessage`.
 - **Fase 2, Draco:** decoder gltf disalin ke `public/draco/`, `src/three/loaders.ts` memakai path lokal (bukan CDN). **Fase 2 selesai.**
+- **Fase 3, scene:** Bromo tampil dengan cahaya hangat, bayangan PCF, fog, dan langit gradien. Bundle gzip: app 146 KB, three 187 KB.

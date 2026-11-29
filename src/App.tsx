@@ -1,5 +1,5 @@
-import { content } from './data/content'
+import { Scene } from './three/Scene'
 
 export function App() {
-  return <h1>{content.site.title}</h1>
+  return <Scene />
 }
