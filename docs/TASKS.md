@@ -5,7 +5,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Fase 0 — Persiapan
 - [x] Siapkan konten placeholder: 5 destinasi, 3 paket, nomor WhatsApp uji
 - [x] Tulis storyboard final (section, urutan destinasi, posisi kamera kasar)
-- [ ] Siapkan Blender + Blender MCP, uji koneksi dengan objek kubus sederhana
+- [x] Siapkan Blender + Blender MCP, uji koneksi dengan objek kubus sederhana
 - [x] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
 
 ## Fase 1 — Prototype modeling (M1)
@@ -74,3 +74,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 0, inisialisasi repo:** repo Git dibuat dan dihubungkan ke `Bayu-Pasifik/jelajah-pulau-3d` (branch `main`). `PRD.md`, `STYLE.md`, dan `TASKS.md` dipindahkan ke `docs/`.
 - **Fase 0, konten placeholder:** `src/data/destinations.json` berisi 5 destinasi Jawa Timur dan 3 paket. Harga, jam, dan nomor WhatsApp (`620000000000`, sengaja tidak valid) masih contoh.
 - **Fase 0, storyboard:** `docs/STORYBOARD.md` memuat 9 section, panjang scroll, letak pulau, dan checkpoint kamera kasar.
+- **Fase 0, Blender MCP:** Blender 5.3 tersambung, kubus uji 1 m dibuat di scene terpisah lalu dihapus. **Fase 0 selesai.**
