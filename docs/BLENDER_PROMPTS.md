@@ -44,7 +44,21 @@ jp_lib.report(scene)
 jp_lib.export_glb(scene, r"<folder proyek>\public\models\island_bromo.glb")
 ```
 
+## Isi tiap pulau
+
+| Skrip | Isi utama | Warna |
+|---|---|---|
+| `island_bromo.py` | kawah, gunung Batok, jeep, cemara | sun, terracotta, forest, mist, ink |
+| `island_jodipan.py` | rumah berundak, sungai, jembatan | forest, terracotta, sun, sky, cream |
+| `island_tumpak_sewu.py` | tebing melengkung, tirai air, kolam | forest, terracotta, sky, mist, ink |
+| `island_ijen.py` | kawah terbuka, danau, belerang | forest, ink, mist, sky, sun |
+| `island_pulau_merah.py` | pantai, pulau kecil, palem, payung | sun, sky, forest, terracotta, cream |
+
+Warna sisi dasar pulau ikut dihitung. Atur lewat `side_color` bila totalnya melebihi 5.
+
 ## Catatan perbaikan
+
+- Bentuk yang dipakai bersama (poligon, atap, pita, pohon bulat) ada di `blender/jp_shapes.py`.
 
 - Gunung memakai `revolve` dengan gelombang radial (alur lereng) dan Subdivision Surface level 1.
 - Pohon cemara tidak diberi subsurf agar bentuk tingkatnya tetap terbaca.
