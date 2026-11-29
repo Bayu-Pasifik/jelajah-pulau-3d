@@ -1,6 +1,6 @@
 import gsap from 'gsap'
 import { MathUtils, Vector3 } from 'three'
-import type { Section } from '../data/sections'
+import { scrollableScreens, type Section } from '../data/sections'
 
 /** Extra scroll (in viewports) the camera stays put before and after a section is pinned. */
 const HOLD_MARGIN = 0.15
@@ -14,13 +14,10 @@ export interface Keyframe {
 }
 
 export function buildKeyframes(sections: Section[]): Keyframe[] {
-  const total = sections.reduce((sum, section) => sum + section.length, 0)
-  const scrollable = Math.max(total - 1, 1)
-  let start = 0
+  const scrollable = scrollableScreens(sections)
 
-  return sections.flatMap(({ length, checkpoint }) => {
+  return sections.flatMap(({ start, length, checkpoint }) => {
     const pinned = [start - HOLD_MARGIN, start + length - 1 + HOLD_MARGIN]
-    start += length
     return pinned.map((offset) => ({
       at: MathUtils.clamp(offset / scrollable, 0, 1),
       position: new Vector3(...checkpoint.position),

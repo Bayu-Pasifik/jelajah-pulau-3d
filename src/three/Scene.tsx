@@ -2,6 +2,7 @@ import { Canvas } from '@react-three/fiber'
 import { Suspense, useMemo } from 'react'
 import type { Section } from '../data/sections'
 import { CameraRig } from './CameraRig'
+import { IslandBoundary } from './IslandBoundary'
 import { IslandModel } from './IslandModel'
 import { Lights } from './Lights'
 import { token } from './theme'
@@ -27,13 +28,16 @@ export function Scene({ sections }: { sections: Section[] }) {
         shadows="percentage"
         camera={{ fov: FOV }}
       >
-        <fog attach="fog" args={[fogColor, 28, 75]} />
+        {/* CameraRig sets the fog range. */}
+        <fog attach="fog" args={[fogColor]} />
         <Lights />
         <CameraRig sections={sections} />
         {destinations.map((destination) => (
-          <Suspense key={destination.id} fallback={null}>
-            <IslandModel model={destination.model} position={destination.mapPosition} />
-          </Suspense>
+          <IslandBoundary key={destination.id} position={destination.mapPosition}>
+            <Suspense fallback={null}>
+              <IslandModel model={destination.model} position={destination.mapPosition} />
+            </Suspense>
+          </IslandBoundary>
         ))}
       </Canvas>
     </div>

@@ -1,19 +1,34 @@
+import { Hero } from './components/Hero'
 import { LoadingScreen } from './components/LoadingScreen'
+import { PageSection } from './components/PageSection'
 import { content } from './data/content'
-import { buildSections } from './data/sections'
+import { buildSections, type Section } from './data/sections'
+import { useParallaxInput } from './hooks/usePointerParallax'
 import { Scene } from './three/Scene'
 
-// Only the Bromo model exists so far. Phase 4 and 5 bring in the other destinations.
-const SECTIONS = buildSections(content.destinations.slice(0, 1))
+const SECTIONS = buildSections(content.destinations)
+
+function sectionBody(section: Section, next: string) {
+  switch (section.kind) {
+    case 'hero':
+      return <Hero next={next} />
+    default:
+      return null
+  }
+}
 
 export function App() {
+  useParallaxInput()
+
   return (
     <>
       <LoadingScreen />
       <Scene sections={SECTIONS} />
       <main>
-        {SECTIONS.map((section) => (
-          <section key={section.id} id={section.id} style={{ height: `${section.length * 100}vh` }} />
+        {SECTIONS.map((section, index) => (
+          <PageSection key={section.id} section={section}>
+            {sectionBody(section, SECTIONS[index + 1]?.id ?? section.id)}
+          </PageSection>
         ))}
       </main>
     </>

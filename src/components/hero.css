@@ -1,0 +1,23 @@
+.hero {
+  max-width: 440px;
+  /* UI parallax stays within 20px. */
+  transform: translate(
+    calc(var(--pointer-x, 0) * -20px),
+    calc(var(--pointer-y, 0) * -20px)
+  );
+}
+
+.hero h1 {
+  font-size: var(--text-2xl);
+}
+
+.hero p {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-md);
+}
+
+@media (max-width: 899px) {
+  .hero h1 {
+    font-size: var(--text-xl);
+  }
+}

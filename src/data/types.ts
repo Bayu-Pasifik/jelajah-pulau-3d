@@ -44,6 +44,7 @@ export interface TourPackage {
 /** Interface labels, kept with the content so a re-skin can reword them. */
 export interface UiText {
   loading: string
+  start: string
 }
 
 export interface Content {

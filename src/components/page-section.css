@@ -1,0 +1,19 @@
+.pin {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  height: 100vh;
+  height: 100svh;
+  padding: var(--page-padding);
+}
+
+/* Wide screens: text sits left of the diorama. */
+@media (min-aspect-ratio: 1 / 1) {
+  .pin {
+    justify-content: center;
+    align-items: flex-start;
+  }
+}

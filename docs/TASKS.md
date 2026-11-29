@@ -29,7 +29,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Loading screen dengan progress
 
 ## Fase 4 — Section dan konten
-- [ ] Hero + parallax mouse/gyro
+- [x] Hero + parallax mouse/gyro
 - [ ] Section peta utuh (titik lokasi menyala bergantian)
 - [ ] Section destinasi (pinned, teks stagger) membaca dari JSON
 - [ ] Section paket (horizontal scroll, kartu per paket)
@@ -89,3 +89,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 3, kamera:** `CameraRig` membaca checkpoint dari `data/sections.ts`, easing `power2.inOut`, damping 0,1, lengkung naik, mundur otomatis di layar potret.
 - **Fase 3, uji scroll:** diuji di Chromium (desktop dan 390 x 844). Langkah kamera terbesar 0,077 m per 0,1% scroll (tanpa lompatan). Render berhenti saat diam dan jalan saat scroll. Belum diuji di HP asli.
 - **Fase 3, loading:** layar muat dengan bar dan persen (dihitung per file), diuji dengan model diperlambat. Tidak ada request ke domain lain. **Fase 3 selesai.**
+- **Fase 4, hero:** judul, tombol "Mulai Jelajah", parallax mouse (UI 20 px, kamera 0,3 m). Gyro sudah dipasang tetapi belum diuji di HP asli. Pulau tanpa GLB tampil sebagai dasar kosong.

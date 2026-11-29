@@ -1,8 +1,13 @@
 import type { Checkpoint, Destination, Vec3 } from './types'
 
+export type SectionKind = 'hero' | 'map' | 'destination' | 'packages' | 'cta'
+
 export interface Section {
   id: string
-  /** Height in viewport units. The camera holds while the section is pinned. */
+  kind: SectionKind
+  /** Scroll offset where the section starts, in viewport heights. */
+  start: number
+  /** Height in viewport heights. Anything above 1 is time spent pinned. */
   length: number
   checkpoint: Checkpoint
   destination?: Destination
@@ -10,8 +15,8 @@ export interface Section {
 
 const add = (a: Vec3, b: Vec3): Vec3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]]
 
-/** A high view that frames every island, derived from the content so re-skins still fit. */
-function overview(destinations: Destination[]): Checkpoint {
+/** High views that frame every island, derived from the content so re-skins still fit. */
+function overviews(destinations: Destination[]): { hero: Checkpoint; map: Checkpoint } {
   const count = Math.max(destinations.length, 1)
   const sum = destinations.reduce<Vec3>((total, d) => add(total, d.mapPosition), [0, 0, 0])
   const center: Vec3 = [sum[0] / count, 0.5, sum[2] / count]
@@ -19,16 +24,21 @@ function overview(destinations: Destination[]): Checkpoint {
     0,
     ...destinations.map((d) => Math.hypot(d.mapPosition[0] - center[0], d.mapPosition[2] - center[2])),
   )
-  const spread = reach + 6
-  return { position: add(center, [0, spread * 1.1, spread * 1.3]), target: center }
+  const spread = reach + 10
+  return {
+    hero: { position: add(center, [0, spread * 0.75, spread * 1.45]), target: center },
+    map: { position: add(center, [0, spread * 1.15, spread * 1.15]), target: center },
+  }
 }
 
 export function buildSections(destinations: Destination[]): Section[] {
-  const map = overview(destinations)
-  return [
-    { id: 'beranda', length: 1, checkpoint: map },
+  const { hero, map } = overviews(destinations)
+  const list: Omit<Section, 'start'>[] = [
+    { id: 'beranda', kind: 'hero', length: 1, checkpoint: hero },
+    { id: 'peta', kind: 'map', length: 1.5, checkpoint: map },
     ...destinations.map((destination) => ({
       id: destination.id,
+      kind: 'destination' as const,
       length: 2,
       destination,
       checkpoint: {
@@ -36,6 +46,20 @@ export function buildSections(destinations: Destination[]): Section[] {
         target: add(destination.mapPosition, destination.camera.target),
       },
     })),
-    { id: 'penutup', length: 1, checkpoint: map },
+    { id: 'paket', kind: 'packages', length: 2, checkpoint: map },
+    { id: 'pesan', kind: 'cta', length: 1, checkpoint: hero },
   ]
+
+  let start = 0
+  return list.map((section) => {
+    const placed = { ...section, start }
+    start += section.length
+    return placed
+  })
+}
+
+/** Total scrollable distance in viewport heights: page height minus the visible screen. */
+export function scrollableScreens(sections: Section[]): number {
+  const last = sections[sections.length - 1]
+  return last ? Math.max(last.start + last.length - 1, 1) : 1
 }

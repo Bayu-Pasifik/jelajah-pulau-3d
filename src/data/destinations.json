@@ -6,7 +6,8 @@
     "whatsappMessage": "Halo, saya mau tanya {name} untuk [jumlah] orang tanggal [..]"
   },
   "ui": {
-    "loading": "Menyiapkan pulau"
+    "loading": "Menyiapkan pulau",
+    "start": "Mulai Jelajah"
   },
   "destinations": [
     {

@@ -3,9 +3,9 @@ import { content } from '../data/content'
 import './loading-screen.css'
 
 export function LoadingScreen() {
-  const { active, loaded, total, progress, errors } = useProgress()
-  // `total` stays 0 until the first model request starts.
-  const done = errors.length > 0 || (!active && total > 0 && loaded === total)
+  const { active, total, progress } = useProgress()
+  // `total` stays 0 until the first model request starts. Failed files also end `active`.
+  const done = !active && total > 0
   const percent = Math.round(progress)
 
   return (

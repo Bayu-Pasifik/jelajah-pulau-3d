@@ -22,6 +22,28 @@ h3 {
   margin: 0 0 var(--space-2);
 }
 
+/* Content scrolls above the fixed 3D canvas. */
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: var(--button-height);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--forest);
+  color: var(--cream);
+  font: 600 var(--text-sm) var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
