@@ -6,6 +6,7 @@ import { IslandBoundary } from './IslandBoundary'
 import { IslandModel } from './IslandModel'
 import { Lights } from './Lights'
 import { MapMarkers } from './MapMarkers'
+import { MapRoute } from './MapRoute'
 import { token } from './theme'
 import './scene.css'
 
@@ -34,6 +35,7 @@ export function Scene({ sections }: { sections: Section[] }) {
         <Lights />
         <CameraRig sections={sections} />
         <MapMarkers sections={sections} />
+        <MapRoute destinations={destinations} />
         {destinations.map((destination) => (
           <IslandBoundary key={destination.id} position={destination.mapPosition}>
             <Suspense fallback={null}>
