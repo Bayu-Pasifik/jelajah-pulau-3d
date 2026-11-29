@@ -1,3 +1,4 @@
+import { DestinationSection } from './components/DestinationSection'
 import { Hero } from './components/Hero'
 import { LoadingScreen } from './components/LoadingScreen'
 import { MapSummary } from './components/MapSummary'
@@ -16,6 +17,16 @@ function sectionBody(section: Section, next: string) {
       return <Hero next={next} />
     case 'map':
       return <MapSummary section={section} screens={SCREENS} />
+    case 'destination':
+      return (
+        section.destination && (
+          <DestinationSection
+            destination={section.destination}
+            start={section.start}
+            screens={SCREENS}
+          />
+        )
+      )
     default:
       return null
   }

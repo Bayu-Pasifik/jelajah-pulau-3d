@@ -56,6 +56,15 @@ main {
   font-size: var(--text-lg);
 }
 
+.badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+}
+
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;

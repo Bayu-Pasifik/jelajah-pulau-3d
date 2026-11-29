@@ -48,6 +48,11 @@ export interface UiText {
   mapTitle: string
   destinationCount: string
   packageCount: string
+  duration: string
+  openHours: string
+  ticket: string
+  perPerson: string
+  openMaps: string
 }
 
 export interface Content {

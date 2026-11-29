@@ -10,7 +10,12 @@
     "start": "Mulai Jelajah",
     "mapTitle": "Peta jelajah",
     "destinationCount": "destinasi",
-    "packageCount": "paket wisata"
+    "packageCount": "paket wisata",
+    "duration": "Durasi",
+    "openHours": "Jam buka",
+    "ticket": "Tiket",
+    "perPerson": "/ orang",
+    "openMaps": "Lihat lokasi di Google Maps"
   },
   "destinations": [
     {
