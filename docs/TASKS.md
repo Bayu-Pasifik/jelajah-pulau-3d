@@ -12,7 +12,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
 - [x] Cek: Shade Smooth, tidak kotak-kotak, di bawah 15k segitiga
 - [x] Export GLB + Draco, cek ukuran di bawah 1 MB
-- [ ] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
+- [x] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
 
 ## Fase 2 — Setup proyek
 - [ ] Inisialisasi Vite + React + TypeScript
@@ -78,3 +78,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 1, diorama Bromo:** dibuat lewat skrip `blender/island_bromo.py` (helper di `blender/jp_lib.py`) dalam scene terpisah.
 - **Fase 1, cek mesh:** 7.556 segitiga, 5 warna, 0 flat face, tampilan halus pada 4 sudut pandang.
 - **Fase 1, export:** `public/models/island_bromo.glb` 50 KB, Draco, normals ikut, tanpa kamera, lampu, atau texture, ukuran 4 x 2,32 x 4 m.
+- **Fase 1, prompt:** prompt final disimpan di `docs/BLENDER_PROMPTS.md`. **Fase 1 (M1) selesai.**
