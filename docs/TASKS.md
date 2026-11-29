@@ -30,7 +30,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 
 ## Fase 4 — Section dan konten
 - [x] Hero + parallax mouse/gyro
-- [ ] Section peta utuh (titik lokasi menyala bergantian)
+- [x] Section peta utuh (titik lokasi menyala bergantian)
 - [ ] Section destinasi (pinned, teks stagger) membaca dari JSON
 - [ ] Section paket (horizontal scroll, kartu per paket)
 - [ ] Section CTA + tombol WhatsApp dengan pesan otomatis
@@ -90,3 +90,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 3, uji scroll:** diuji di Chromium (desktop dan 390 x 844). Langkah kamera terbesar 0,077 m per 0,1% scroll (tanpa lompatan). Render berhenti saat diam dan jalan saat scroll. Belum diuji di HP asli.
 - **Fase 3, loading:** layar muat dengan bar dan persen (dihitung per file), diuji dengan model diperlambat. Tidak ada request ke domain lain. **Fase 3 selesai.**
 - **Fase 4, hero:** judul, tombol "Mulai Jelajah", parallax mouse (UI 20 px, kamera 0,3 m). Gyro sudah dipasang tetapi belum diuji di HP asli. Pulau tanpa GLB tampil sebagai dasar kosong.
+- **Fase 4, peta utuh:** pin 3D dan daftar nama menyala bergantian (5 dari 5 teruji), ringkasan jumlah destinasi dan paket.

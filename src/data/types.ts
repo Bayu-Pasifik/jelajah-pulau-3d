@@ -45,6 +45,9 @@ export interface TourPackage {
 export interface UiText {
   loading: string
   start: string
+  mapTitle: string
+  destinationCount: string
+  packageCount: string
 }
 
 export interface Content {

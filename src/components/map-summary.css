@@ -1,0 +1,27 @@
+.map-summary p {
+  margin: 0 0 var(--space-2);
+}
+
+.map-summary ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-summary li {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--mist);
+  font-size: var(--text-xs);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.map-summary li[aria-current] {
+  background: var(--forest);
+  color: var(--cream);
+}

@@ -44,6 +44,18 @@ main {
   cursor: pointer;
 }
 
+.card {
+  width: min(100%, 400px);
+  padding: var(--space-3);
+  border-radius: var(--radius-card);
+  background: var(--cream);
+  box-shadow: var(--shadow-card);
+}
+
+.card h2 {
+  font-size: var(--text-lg);
+}
+
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;

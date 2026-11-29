@@ -1,17 +1,21 @@
 import { Hero } from './components/Hero'
 import { LoadingScreen } from './components/LoadingScreen'
+import { MapSummary } from './components/MapSummary'
 import { PageSection } from './components/PageSection'
 import { content } from './data/content'
-import { buildSections, type Section } from './data/sections'
+import { buildSections, scrollableScreens, type Section } from './data/sections'
 import { useParallaxInput } from './hooks/usePointerParallax'
 import { Scene } from './three/Scene'
 
 const SECTIONS = buildSections(content.destinations)
+const SCREENS = scrollableScreens(SECTIONS)
 
 function sectionBody(section: Section, next: string) {
   switch (section.kind) {
     case 'hero':
       return <Hero next={next} />
+    case 'map':
+      return <MapSummary section={section} screens={SCREENS} />
     default:
       return null
   }
