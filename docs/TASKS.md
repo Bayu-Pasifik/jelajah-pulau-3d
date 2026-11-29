@@ -9,7 +9,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
 
 ## Fase 1 — Prototype modeling (M1)
-- [ ] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
+- [x] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
 - [ ] Cek: Shade Smooth, tidak kotak-kotak, di bawah 15k segitiga
 - [ ] Export GLB + Draco, cek ukuran di bawah 1 MB
 - [ ] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
@@ -75,3 +75,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 0, konten placeholder:** `src/data/destinations.json` berisi 5 destinasi Jawa Timur dan 3 paket. Harga, jam, dan nomor WhatsApp (`620000000000`, sengaja tidak valid) masih contoh.
 - **Fase 0, storyboard:** `docs/STORYBOARD.md` memuat 9 section, panjang scroll, letak pulau, dan checkpoint kamera kasar.
 - **Fase 0, Blender MCP:** Blender 5.3 tersambung, kubus uji 1 m dibuat di scene terpisah lalu dihapus. **Fase 0 selesai.**
+- **Fase 1, diorama Bromo:** dibuat lewat skrip `blender/island_bromo.py` (helper di `blender/jp_lib.py`) dalam scene terpisah.
