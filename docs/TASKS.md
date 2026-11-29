@@ -15,7 +15,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
 
 ## Fase 2 — Setup proyek
-- [ ] Inisialisasi Vite + React + TypeScript
+- [x] Inisialisasi Vite + React + TypeScript
 - [ ] Pasang three, @react-three/fiber, drei, gsap
 - [ ] Buat `tokens.css` dari `STYLE.md`
 - [ ] Buat `destinations.json` dengan struktur dari PRD dan tipe TypeScript-nya
@@ -79,3 +79,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 1, cek mesh:** 7.556 segitiga, 5 warna, 0 flat face, tampilan halus pada 4 sudut pandang.
 - **Fase 1, export:** `public/models/island_bromo.glb` 50 KB, Draco, normals ikut, tanpa kamera, lampu, atau texture, ukuran 4 x 2,32 x 4 m.
 - **Fase 1, prompt:** prompt final disimpan di `docs/BLENDER_PROMPTS.md`. **Fase 1 (M1) selesai.**
+- **Fase 2, init:** Vite 8, React 19, TypeScript 6 strict, ESLint, Prettier. `base: './'` dan judul halaman diisi dari JSON.
