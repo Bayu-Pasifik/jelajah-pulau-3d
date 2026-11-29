@@ -53,7 +53,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Fase 6b — Konten asli
 - [ ] Ganti teks, harga, dan foto dengan data asli
 - [ ] Pastikan foto milik sendiri atau berlisensi
-- [ ] Tambah meta SEO, Open Graph, favicon
+- [x] Tambah meta SEO, Open Graph, favicon
 
 ## Fase 7 — Deploy (M4)
 - [ ] `vite.config.ts` dengan `base: './'`
@@ -105,3 +105,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 6, optimasi:** kode 3D (beserta model) baru diunduh bila WebGL tersedia. Gzip: entry 73 KB, 3D 126 KB, three 187 KB. Kelima model tetap dimuat sekaligus karena hero menampilkan seluruh peta (total 234 KB). Belum ada gambar yang perlu dikompres.
 - **Fase 6, Lighthouse:** satu kali jalan mode mobile terhadap build lokal: Performance 84, Accessibility 100, FCP 2,6 s, TBT 180 ms, CLS 0. LCP 3,6 s masih di atas target PRD 3 s (tagline hero menunggu bundle 3D). Ulangi di domain asli.
 - **Fase 6, belum selesai:** uji pin dan scroll horizontal di Android dan iOS Safari perlu perangkat asli. Titik rawan: tinggi section memakai `vh`, sedangkan area pin memakai `svh`.
+- **Fase 6b, SEO:** judul, deskripsi, tag Open Graph, `favicon.svg`, dan `og.jpg` dibuat dari render sendiri. `og:image`, `og:url`, dan canonical baru muncul setelah `site.url` diisi domain asli. Teks asli dan foto masih menunggu data (dikerjakan lebih dulu atas persetujuan).

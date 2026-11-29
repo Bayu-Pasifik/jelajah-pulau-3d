@@ -3,6 +3,12 @@ export type Vec3 = [number, number, number]
 export interface Site {
   title: string
   tagline: string
+  /** Search engine and link preview text. */
+  description: string
+  /** Public address with a trailing slash. Empty until the domain is known. */
+  url: string
+  /** Browser toolbar color; keep in step with `--sky` in tokens.css. */
+  themeColor: string
   /** International format without "+", used in wa.me links. */
   whatsapp: string
   /** `{name}` is replaced with the package name. */
