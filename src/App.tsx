@@ -5,6 +5,7 @@ import { LoadingScreen } from './components/LoadingScreen'
 import { MapSummary } from './components/MapSummary'
 import { PackagesSection } from './components/PackagesSection'
 import { PageSection } from './components/PageSection'
+import { ScrollNav } from './components/ScrollNav'
 import { content } from './data/content'
 import { buildSections, scrollableScreens, type Section } from './data/sections'
 import { useParallaxInput } from './hooks/usePointerParallax'
@@ -45,6 +46,7 @@ export function App() {
     <>
       <LoadingScreen />
       <Scene sections={SECTIONS} />
+      <ScrollNav sections={SECTIONS} screens={SCREENS} />
       <main>
         {SECTIONS.map((section, index) => (
           <PageSection key={section.id} section={section}>

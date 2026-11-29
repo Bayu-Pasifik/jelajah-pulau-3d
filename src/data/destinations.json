@@ -22,7 +22,14 @@
     "order": "Pesan via WhatsApp",
     "ctaTitle": "Siap berangkat?",
     "ctaText": "Tanyakan jadwal dan harga rombongan. Kami balas lewat WhatsApp.",
-    "ctaSubject": "paket wisata"
+    "ctaSubject": "paket wisata",
+    "navLabel": "Lompat ke bagian",
+    "nav": {
+      "hero": "Beranda",
+      "map": "Peta",
+      "packages": "Paket",
+      "cta": "Pesan"
+    }
   },
   "destinations": [
     {

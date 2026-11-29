@@ -61,6 +61,14 @@ export interface UiText {
   ctaText: string
   /** Replaces `{name}` in the message of the closing call to action. */
   ctaSubject: string
+  navLabel: string
+  /** Names of the sections that are not destinations. */
+  nav: {
+    hero: string
+    map: string
+    packages: string
+    cta: string
+  }
 }
 
 export interface Content {

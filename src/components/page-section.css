@@ -8,6 +8,8 @@
   height: 100vh;
   height: 100svh;
   padding: var(--page-padding);
+  /* Leaves room for the section dots. */
+  padding-right: max(var(--page-padding), calc(var(--touch-target) + 8px));
 }
 
 /* Wide screens: text sits left of the diorama. */
