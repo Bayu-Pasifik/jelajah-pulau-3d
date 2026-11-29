@@ -1,3 +1,4 @@
+import { CallToAction } from './components/CallToAction'
 import { DestinationSection } from './components/DestinationSection'
 import { Hero } from './components/Hero'
 import { LoadingScreen } from './components/LoadingScreen'
@@ -30,6 +31,8 @@ function sectionBody(section: Section, next: string) {
       )
     case 'packages':
       return <PackagesSection section={section} screens={SCREENS} />
+    case 'cta':
+      return <CallToAction />
     default:
       return null
   }

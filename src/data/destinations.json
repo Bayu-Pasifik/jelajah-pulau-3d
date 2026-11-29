@@ -18,7 +18,11 @@
     "openMaps": "Lihat lokasi di Google Maps",
     "packagesTitle": "Paket wisata",
     "includes": "Termasuk",
-    "stops": "Destinasi"
+    "stops": "Destinasi",
+    "order": "Pesan via WhatsApp",
+    "ctaTitle": "Siap berangkat?",
+    "ctaText": "Tanyakan jadwal dan harga rombongan. Kami balas lewat WhatsApp.",
+    "ctaSubject": "paket wisata"
   },
   "destinations": [
     {

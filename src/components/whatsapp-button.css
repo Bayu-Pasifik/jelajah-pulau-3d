@@ -1,0 +1,5 @@
+/* Ink on WhatsApp green: light text on this green fails WCAG AA. */
+.button.button-whatsapp {
+  background: var(--whatsapp);
+  color: var(--ink);
+}

@@ -56,6 +56,11 @@ export interface UiText {
   packagesTitle: string
   includes: string
   stops: string
+  order: string
+  ctaTitle: string
+  ctaText: string
+  /** Replaces `{name}` in the message of the closing call to action. */
+  ctaSubject: string
 }
 
 export interface Content {

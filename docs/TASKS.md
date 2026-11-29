@@ -33,7 +33,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Section peta utuh (titik lokasi menyala bergantian)
 - [x] Section destinasi (pinned, teks stagger) membaca dari JSON
 - [x] Section paket (horizontal scroll, kartu per paket)
-- [ ] Section CTA + tombol WhatsApp dengan pesan otomatis
+- [x] Section CTA + tombol WhatsApp dengan pesan otomatis
 - [ ] Navigasi: progress indicator dan lompat ke destinasi
 
 ## Fase 5 — Model lengkap (M2)
@@ -93,3 +93,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 4, peta utuh:** pin 3D dan daftar nama menyala bergantian (5 dari 5 teruji), ringkasan jumlah destinasi dan paket.
 - **Fase 4, destinasi:** pin memakai `position: sticky`, teks muncul bertahap mengikuti scroll, semua isi dari JSON, termasuk tautan Google Maps. Dicek pada 1280 x 800, 390 x 844, dan 360 x 640.
 - **Fase 4, paket:** scroll vertikal menggeser baris kartu saat section ter-pin; kartu terakhir teruji terlihat penuh pada tiga ukuran layar.
+- **Fase 4, CTA:** 4 tautan `wa.me` (3 paket dan 1 penutup) berisi pesan sesuai paket; tombol bisa difokus keyboard dan kartunya ikut bergeser. Nomor masih contoh.

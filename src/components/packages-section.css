@@ -35,6 +35,11 @@
   margin: 0;
 }
 
+/* Buttons line up at the bottom when card texts differ in length. */
+.package > .button {
+  margin-top: auto;
+}
+
 .package h3 {
   font-size: var(--text-md);
 }

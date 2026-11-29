@@ -1,6 +1,7 @@
 import { content } from '../data/content'
 import { formatPrice } from '../data/format'
 import type { TourPackage } from '../data/types'
+import { WhatsAppButton } from './WhatsAppButton'
 
 export function PackageCard({ tour }: { tour: TourPackage }) {
   const { destinations, ui } = content
@@ -21,6 +22,7 @@ export function PackageCard({ tour }: { tour: TourPackage }) {
       <p>
         <strong>{ui.stops}:</strong> {stops.join(', ')}
       </p>
+      <WhatsAppButton subject={tour.name} />
     </article>
   )
 }
