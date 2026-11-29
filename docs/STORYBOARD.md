@@ -30,10 +30,10 @@ Versi 1. Posisi kamera masih kasar dan akan disetel ulang setelah semua model te
 | Destinasi | `mapPosition` | Checkpoint dunia (posisi / target) |
 |---|---|---|
 | `bromo` | `[-6, 0, 1]` | `[-2, 3, 7]` / `[-6, 0.8, 1]` |
-| `jodipan` | `[-3, 0, -4]` | `[-7, 3.5, 1.5]` / `[-3, 0.6, -4]` |
+| `jodipan` | `[-3, 0, -4]` | `[-4, 5, 3]` / `[-3, 0.7, -4]` |
 | `tumpak-sewu` | `[1, 0, 2]` | `[4, 2.5, 8.5]` / `[1, 1, 2]` |
-| `ijen` | `[5, 0, -3]` | `[1.5, 4, 2.5]` / `[5, 0.7, -3]` |
-| `pulau-merah` | `[7, 0, 2]` | `[11.5, 2.5, 7.5]` / `[7, 0.5, 2]` |
+| `ijen` | `[5, 0, -3]` | `[5.8, 5.2, 3.8]` / `[5, 0.7, -3]` |
+| `pulau-merah` | `[7, 0, 2]` | `[9.4, 4.8, 8.8]` / `[7, 0.5, 2]` |
 
 ## Gerak kamera
 
