@@ -65,6 +65,13 @@ main {
   font-weight: 700;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .loading-fill,
+  .scroll-nav button::before {
+    transition: none !important;
+  }
+}
+
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;

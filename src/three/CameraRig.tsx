@@ -1,8 +1,9 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useCallback, useEffect, useMemo, useRef } from 'react'
 import { Fog, PerspectiveCamera, Vector3 } from 'three'
-import { scrollableScreens, type Section } from '../data/sections'
+import { currentSection, scrollableScreens, type Section } from '../data/sections'
 import { pointer, usePointerChange } from '../hooks/usePointerParallax'
+import { useReducedMotion } from '../hooks/useReducedMotion'
 import { useScrollProgress } from '../hooks/useScrollProgress'
 import { buildKeyframes, samplePath } from './cameraPath'
 
@@ -19,6 +20,9 @@ const SETTLED = 1e-6
 /** Fog range, measured from the point the camera looks at. */
 const FOG_NEAR = 6
 const FOG_FAR = 55
+/** Cross-fade used instead of camera flights when reduced motion is requested. */
+const FADE: Keyframe[] = [{ opacity: 0 }, { opacity: 1 }]
+const FADE_MS = 400
 
 /** Wide screens keep text on the left, tall screens keep it at the bottom. */
 function useTextSafeFraming() {
@@ -43,6 +47,7 @@ export function CameraRig({ sections }: { sections: Section[] }) {
   const frames = useMemo(() => buildKeyframes(sections), [sections])
   const screens = useMemo(() => scrollableScreens(sections), [sections])
   const progress = useScrollProgress(redraw)
+  const calm = useReducedMotion()
   usePointerChange(redraw)
   useTextSafeFraming()
   const rig = useRef({
@@ -50,11 +55,23 @@ export function CameraRig({ sections }: { sections: Section[] }) {
     goalTarget: new Vector3(),
     target: new Vector3(),
     ready: false,
+    section: 0,
   })
 
-  useFrame(({ camera, scene, size }, delta) => {
+  useFrame(({ camera, scene, size, gl }, delta) => {
     const { goal, goalTarget, target } = rig.current
-    samplePath(frames, progress.current, goal, goalTarget)
+    if (calm) {
+      const index = currentSection(sections, progress.current * screens)
+      const checkpoint = sections[index]?.checkpoint
+      if (checkpoint) {
+        goal.fromArray(checkpoint.position)
+        goalTarget.fromArray(checkpoint.target)
+      }
+      if (index !== rig.current.section) gl.domElement.animate(FADE, FADE_MS)
+      rig.current.section = index
+    } else {
+      samplePath(frames, progress.current, goal, goalTarget)
+    }
 
     const pull = Math.max(1, MIN_ASPECT / (size.width / size.height))
     goal.sub(goalTarget).multiplyScalar(pull).add(goalTarget)
@@ -66,7 +83,7 @@ export function CameraRig({ sections }: { sections: Section[] }) {
 
     // Frames are on demand, so the first delta after a pause can be huge.
     const step = Math.min(delta, 1 / 30) * 60
-    const alpha = rig.current.ready ? 1 - (1 - DAMPING) ** step : 1
+    const alpha = rig.current.ready && !calm ? 1 - (1 - DAMPING) ** step : 1
     rig.current.ready = true
 
     camera.position.lerp(goal, alpha)

@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { content } from '../data/content'
-import type { Section } from '../data/sections'
+import { currentSection, type Section } from '../data/sections'
 import { useScrollProgress } from '../hooks/useScrollProgress'
 import { scrollToSection } from './scrollToSection'
 import './scroll-nav.css'
@@ -23,10 +23,7 @@ export function ScrollNav({ sections, screens }: Props) {
 
   useScrollProgress((progress) => {
     if (bar.current) bar.current.style.transform = `scaleX(${progress})`
-    // A section becomes current once it covers half of the screen.
-    const position = progress * screens + 0.5
-    // Sections are ordered. findLastIndex is avoided because iOS 15.0 lacks it.
-    setCurrent(sections.filter((section) => section.start <= position).length - 1)
+    setCurrent(currentSection(sections, progress * screens))
   })
 
   return (

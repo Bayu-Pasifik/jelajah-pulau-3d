@@ -61,6 +61,14 @@ export function buildSections(destinations: Destination[]): Section[] {
   })
 }
 
+/**
+ * Index of the section that covers at least half of the screen at this scroll offset.
+ * findLastIndex is avoided because iOS 15.0 lacks it.
+ */
+export function currentSection(sections: Section[], screens: number): number {
+  return Math.max(0, sections.filter((section) => section.start <= screens + 0.5).length - 1)
+}
+
 /** Total scrollable distance in viewport heights: page height minus the visible screen. */
 export function scrollableScreens(sections: Section[]): number {
   const last = sections[sections.length - 1]

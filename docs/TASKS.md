@@ -46,7 +46,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] `useIsMobile` dan fallback: pixel ratio 1.5, bayangan dimatikan, partikel dikurangi
 - [ ] Uji pin + horizontal scroll di Android dan iOS Safari
 - [x] Fallback tanpa WebGL (versi 2D statis)
-- [ ] Hormati `prefers-reduced-motion`
+- [x] Hormati `prefers-reduced-motion`
 - [ ] Optimasi: lazy load model, kompres gambar WebP, cek bundle
 - [ ] Lighthouse mobile: Performance minimal 70, Accessibility minimal 90
 
@@ -101,3 +101,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 5, pemasangan:** 5 model tampil tanpa error. Checkpoint Jodipan, Ijen, dan Pulau Merah disetel ulang; jalur kamera tidak menembus pulau (4.000 sampel). Dicek pada 1280 x 800, 390 x 844, dan 360 x 640. **Fase 5 (M2) selesai.**
 - **Fase 6, mobile:** `useIsMobile` membatasi pixel ratio 1,5 dan mematikan shadow map (terukur di emulasi HP; desktop tetap 2 dengan bayangan). Tidak ada sistem partikel, jadi tidak ada yang dikurangi.
 - **Fase 6, tanpa WebGL:** `StaticSite` menampilkan 5 destinasi, 3 paket, dan CTA tanpa canvas; juga dipakai bila scene 3D error. Diuji dengan WebGL diblokir.
+- **Fase 6, reduced motion:** kamera pindah langsung dengan fade 0,4 s saat ganti section, parallax dan stagger teks mati, lompat navigasi tanpa animasi. Geser paket tetap mengikuti scroll pengguna.
