@@ -39,7 +39,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Fase 5 — Model lengkap (M2)
 - [x] Buat diorama destinasi 2-5 dengan dasar pulau yang sama
 - [x] Buat peta utama yang menyusun semua pulau
-- [ ] Export semua GLB, total di bawah 6 MB
+- [x] Export semua GLB, total di bawah 6 MB
 - [ ] Pasang semua model dan atur checkpoint kamera tiap destinasi
 
 ## Fase 6 — Mobile dan performa (M3)
@@ -97,3 +97,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 4, navigasi:** bar progress di atas dan 9 titik lompat di kanan, semua teruji menuju section yang benar. **Fase 4 selesai.** Catatan untuk Fase 5: di layar potret kecil, kamera Jodipan melewati pulau Bromo sehingga checkpoint perlu disetel.
 - **Fase 5, diorama 2-5:** Jodipan (6.488 segitiga), Tumpak Sewu (7.980), Ijen (4.970), Pulau Merah (2.764), masing-masing 5 warna, tanpa flat face. Bentuk bersama ada di `blender/jp_shapes.py`.
 - **Fase 5, peta utama:** disusun di kode dari `mapPosition` tiap pulau, dihubungkan jalur titik (`MapRoute`). Tidak ada GLB peta terpisah, agar ganti JSON tetap tanpa edit kode dan geometri tidak digandakan.
+- **Fase 5, export:** 5 GLB Draco, total 234 KB (terbesar Jodipan 64 KB), semua selebar 4 x 4 m, normals ikut, tanpa texture, kamera, atau lampu.

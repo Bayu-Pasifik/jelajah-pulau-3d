@@ -57,7 +57,7 @@ def _palm(scene, name, x, y, scale, lean):
 
 
 def _palms(scene):
-    spots = [(-1.55, -0.55, 1.15, 0.6), (-1.35, -1.35, 0.85, -0.5), (1.55, -0.45, 1.0, -0.7), (1.65, -1.45, 0.75, 0.4)]
+    spots = [(-1.55, -0.55, 1.15, 0.6), (-1.35, -1.35, 0.85, -0.5), (1.55, -0.45, 1.0, -0.7), (1.5, -1.45, 0.75, 0.4)]
     for index, spot in enumerate(spots, start=1):
         _palm(scene, f"tree_{index:02d}", *spot)
 
