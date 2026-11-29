@@ -18,7 +18,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Inisialisasi Vite + React + TypeScript
 - [x] Pasang three, @react-three/fiber, drei, gsap
 - [x] Buat `tokens.css` dari `STYLE.md`
-- [ ] Buat `destinations.json` dengan struktur dari PRD dan tipe TypeScript-nya
+- [x] Buat `destinations.json` dengan struktur dari PRD dan tipe TypeScript-nya
 - [ ] Salin decoder Draco ke `public/draco/` dan konfigurasi loader
 
 ## Fase 3 — Scene dan kamera
@@ -82,3 +82,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 2, init:** Vite 8, React 19, TypeScript 6 strict, ESLint, Prettier. `base: './'` dan judul halaman diisi dari JSON.
 - **Fase 2, dependency:** three 0.187, fiber 9, drei 10, gsap 3.15. Dampak ukuran bundle diukur setelah scene dipakai (awal: 69,7 KB gzip untuk React saja).
 - **Fase 2, token:** `src/styles/tokens.css` dan `base.css`. Font di-host sendiri lewat `@fontsource-variable` agar IP pengunjung tidak terkirim ke Google (hanya file font, tanpa JS).
+- **Fase 2, tipe data:** `src/data/types.ts` dan `content.ts`. Build gagal bila ada field JSON yang hilang atau salah tipe. Tambahan dari PRD: `headline`, `mapPosition`, `whatsappMessage`.
