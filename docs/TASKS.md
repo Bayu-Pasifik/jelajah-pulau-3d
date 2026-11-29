@@ -10,7 +10,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 
 ## Fase 1 — Prototype modeling (M1)
 - [x] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
-- [ ] Cek: Shade Smooth, tidak kotak-kotak, di bawah 15k segitiga
+- [x] Cek: Shade Smooth, tidak kotak-kotak, di bawah 15k segitiga
 - [ ] Export GLB + Draco, cek ukuran di bawah 1 MB
 - [ ] Perbaiki prompt Blender MCP bila hasil kurang halus, simpan prompt final di `docs/BLENDER_PROMPTS.md`
 
@@ -76,3 +76,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 0, storyboard:** `docs/STORYBOARD.md` memuat 9 section, panjang scroll, letak pulau, dan checkpoint kamera kasar.
 - **Fase 0, Blender MCP:** Blender 5.3 tersambung, kubus uji 1 m dibuat di scene terpisah lalu dihapus. **Fase 0 selesai.**
 - **Fase 1, diorama Bromo:** dibuat lewat skrip `blender/island_bromo.py` (helper di `blender/jp_lib.py`) dalam scene terpisah.
+- **Fase 1, cek mesh:** 7.556 segitiga, 5 warna, 0 flat face, tampilan halus pada 4 sudut pandang.
