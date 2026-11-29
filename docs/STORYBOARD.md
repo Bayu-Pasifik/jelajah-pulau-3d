@@ -15,15 +15,15 @@ Versi 1. Posisi kamera masih kasar dan akan disetel ulang setelah semua model te
 
 | No | Section | Panjang | Kamera | Isi dan gerak |
 |---|---|---|---|---|
-| 1 | Hero | 1 | posisi `[0.5, 10, 18]`, target `[0.5, 0, -0.5]` | Peta mengambang, judul, tagline, tombol "Mulai Jelajah", parallax mouse atau gyro |
-| 2 | Peta utuh (pinned) | 1.5 | posisi `[0.5, 15, 15]`, target `[0.5, 0, -0.5]` | Titik lokasi menyala bergantian sesuai urutan destinasi, ringkasan jumlah destinasi dan paket |
+| 1 | Hero | 1 | tampilan hero (rendah dan jauh), dihitung dari letak semua pulau | Peta mengambang, judul, tagline, tombol "Mulai Jelajah", parallax mouse atau gyro |
+| 2 | Peta utuh (pinned) | 1.5 | tampilan peta (tinggi), dihitung dari letak semua pulau | Titik lokasi menyala bergantian sesuai urutan destinasi, ringkasan jumlah destinasi dan paket |
 | 3 | Gunung Bromo (pinned) | 2 | checkpoint `bromo` | Teks masuk bertahap di samping diorama |
 | 4 | Kampung Jodipan (pinned) | 2 | checkpoint `jodipan` | Sama |
 | 5 | Air Terjun Tumpak Sewu (pinned) | 2 | checkpoint `tumpak-sewu` | Sama |
 | 6 | Kawah Ijen (pinned) | 2 | checkpoint `ijen` | Sama |
 | 7 | Pantai Pulau Merah (pinned) | 2 | checkpoint `pulau-merah` | Sama |
-| 8 | Paket wisata (pinned, horizontal) | 2 | kembali ke posisi peta utuh | Kartu paket bergeser ke samping, tiap kartu punya tombol WhatsApp |
-| 9 | CTA | 1 | posisi hero | Ajakan pesan dan tombol WhatsApp |
+| 8 | Paket wisata (pinned, horizontal) | 2 | posisi peta, bidikan di depan peta agar peta naik di layar | Kartu paket bergeser ke samping, tiap kartu punya tombol WhatsApp |
+| 9 | CTA | 1 | tampilan hero | Ajakan pesan dan tombol WhatsApp |
 
 ## Letak pulau di peta
 
