@@ -6,7 +6,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [ ] Siapkan konten placeholder: 5 destinasi, 3 paket, nomor WhatsApp uji
 - [ ] Tulis storyboard final (section, urutan destinasi, posisi kamera kasar)
 - [ ] Siapkan Blender + Blender MCP, uji koneksi dengan objek kubus sederhana
-- [ ] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
+- [x] Inisialisasi repo, salin `CLAUDE.md` dan folder `docs/`
 
 ## Fase 1 — Prototype modeling (M1)
 - [ ] Buat **satu** diorama pulau 4x4 m (misal gunung) lewat Blender MCP
@@ -71,3 +71,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 
 ## Catatan kerja
 <!-- Claude Code: tulis ringkasan singkat tiap task selesai di sini -->
+- **Fase 0, inisialisasi repo:** repo Git dibuat dan dihubungkan ke `Bayu-Pasifik/jelajah-pulau-3d` (branch `main`). `PRD.md`, `STYLE.md`, dan `TASKS.md` dipindahkan ke `docs/`.
