@@ -109,3 +109,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 7, base path:** `base: './'` sudah aktif. Build diuji dari subfolder `/liburan/`: model, decoder Draco, dan favicon termuat tanpa request gagal.
 - **Fase 7, .htaccess:** `public/.htaccess` mengatur MIME `.glb` dan `.wasm`, brotli atau gzip, serta cache (1 tahun untuk file ber-hash, 1 hari untuk model). Pola nama file sudah dicocokkan dengan hasil build, tetapi belum diuji di server Apache.
 - **Fase 7, README:** cara menjalankan, mengganti konten, model, dan tampilan, serta deploy. Upload dan uji di domain asli belum dikerjakan (menunggu hosting).
+- **Tambahan, demo GitHub Pages:** deploy otomatis lewat GitHub Actions ke `https://bayu-pasifik.github.io/jelajah-pulau-3d/`, `site.url` diisi, dan label demo (`ui.demoNotice`) ditambahkan karena harga dan kontak masih contoh. Task shared hosting tetap terbuka.

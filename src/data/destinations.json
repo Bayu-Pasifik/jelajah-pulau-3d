@@ -2,13 +2,14 @@
   "site": {
     "title": "Jelajah Pulau",
     "tagline": "Liburan Jawa Timur, satu pulau demi satu pulau",
-    "description": "Katalog destinasi dan paket wisata Jawa Timur: Bromo, Jodipan, Tumpak Sewu, Ijen, dan Pulau Merah. Lihat harga dan pesan lewat WhatsApp.",
-    "url": "",
+    "description": "Demo katalog destinasi dan paket wisata Jawa Timur: Bromo, Jodipan, Tumpak Sewu, Ijen, dan Pulau Merah. Harga dan kontak hanya contoh.",
+    "url": "https://bayu-pasifik.github.io/jelajah-pulau-3d/",
     "themeColor": "#BFE3F2",
     "whatsapp": "620000000000",
     "whatsappMessage": "Halo, saya mau tanya {name} untuk [jumlah] orang tanggal [..]"
   },
   "ui": {
+    "demoNotice": "Demo: harga dan kontak hanya contoh",
     "loading": "Menyiapkan pulau",
     "start": "Mulai Jelajah",
     "mapTitle": "Peta jelajah",

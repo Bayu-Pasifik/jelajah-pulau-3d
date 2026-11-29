@@ -28,6 +28,7 @@ Semua teks, harga, dan nomor ada di `src/data/destinations.json`. Komponen tidak
 | `site.whatsapp` | Nomor format internasional tanpa `+`, contoh `62812...`. Nilai bawaan sengaja tidak valid |
 | `site.whatsappMessage` | Pesan otomatis. `{name}` diganti nama paket |
 | `ui` | Label tombol dan judul bagian |
+| `ui.demoNotice` | Label peringatan di atas halaman. Kosongkan bila data sudah asli |
 | `destinations` | Satu entri per destinasi |
 | `packages` | Satu entri per paket. `destinations` berisi `id` destinasi |
 
@@ -53,6 +54,12 @@ Model bawaan dibuat dari skrip di `blender/` lewat Blender MCP. Prompt dan cara 
 - Warna, font, dan jarak: `src/styles/tokens.css`.
 - Favicon: `public/favicon.svg`.
 - Gambar pratinjau tautan: `public/og.jpg` (1200 x 630). Ganti dengan tangkapan layar hero yang baru setelah konten atau model berubah.
+
+## Demo di GitHub Pages
+
+Setiap push ke `main` menjalankan `.github/workflows/deploy.yml` (lint, build, deploy) ke <https://bayu-pasifik.github.io/jelajah-pulau-3d/>. Di repo baru, pilih **Settings > Pages > Source: GitHub Actions** sekali saja. `.htaccess` tidak dipakai oleh GitHub Pages.
+
+Untuk dipakai klien: isi data asli, kosongkan `ui.demoNotice`, dan ganti `site.url`.
 
 ## Deploy ke shared hosting
 

@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react'
+import { DemoNotice } from './components/DemoNotice'
 import { ErrorFallback } from './components/ErrorFallback'
 import { LoadingFallback } from './components/LoadingFallback'
 import { StaticSite } from './components/StaticSite'
@@ -11,7 +12,7 @@ const ImmersiveSite = lazy(() =>
 
 const WEBGL = supportsWebGL()
 
-export function App() {
+function Site() {
   if (!WEBGL) return <StaticSite />
 
   return (
@@ -20,5 +21,14 @@ export function App() {
         <ImmersiveSite />
       </Suspense>
     </ErrorFallback>
+  )
+}
+
+export function App() {
+  return (
+    <>
+      <DemoNotice />
+      <Site />
+    </>
   )
 }

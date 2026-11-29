@@ -49,6 +49,8 @@ export interface TourPackage {
 
 /** Interface labels, kept with the content so a re-skin can reword them. */
 export interface UiText {
+  /** Shown on top of every view. Leave empty once the data is real. */
+  demoNotice: string
   loading: string
   start: string
   mapTitle: string
