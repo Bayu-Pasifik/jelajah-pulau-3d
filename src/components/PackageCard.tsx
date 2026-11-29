@@ -2,6 +2,7 @@ import { content } from '../data/content'
 import { formatPrice } from '../data/format'
 import type { TourPackage } from '../data/types'
 import { WhatsAppButton } from './WhatsAppButton'
+import './package-card.css'
 
 export function PackageCard({ tour }: { tour: TourPackage }) {
   const { destinations, ui } = content

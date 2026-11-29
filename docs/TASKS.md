@@ -45,7 +45,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Fase 6 — Mobile dan performa (M3)
 - [x] `useIsMobile` dan fallback: pixel ratio 1.5, bayangan dimatikan, partikel dikurangi
 - [ ] Uji pin + horizontal scroll di Android dan iOS Safari
-- [ ] Fallback tanpa WebGL (versi 2D statis)
+- [x] Fallback tanpa WebGL (versi 2D statis)
 - [ ] Hormati `prefers-reduced-motion`
 - [ ] Optimasi: lazy load model, kompres gambar WebP, cek bundle
 - [ ] Lighthouse mobile: Performance minimal 70, Accessibility minimal 90
@@ -100,3 +100,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 5, export:** 5 GLB Draco, total 234 KB (terbesar Jodipan 64 KB), semua selebar 4 x 4 m, normals ikut, tanpa texture, kamera, atau lampu.
 - **Fase 5, pemasangan:** 5 model tampil tanpa error. Checkpoint Jodipan, Ijen, dan Pulau Merah disetel ulang; jalur kamera tidak menembus pulau (4.000 sampel). Dicek pada 1280 x 800, 390 x 844, dan 360 x 640. **Fase 5 (M2) selesai.**
 - **Fase 6, mobile:** `useIsMobile` membatasi pixel ratio 1,5 dan mematikan shadow map (terukur di emulasi HP; desktop tetap 2 dengan bayangan). Tidak ada sistem partikel, jadi tidak ada yang dikurangi.
+- **Fase 6, tanpa WebGL:** `StaticSite` menampilkan 5 destinasi, 3 paket, dan CTA tanpa canvas; juga dipakai bila scene 3D error. Diuji dengan WebGL diblokir.

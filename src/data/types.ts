@@ -53,6 +53,7 @@ export interface UiText {
   ticket: string
   perPerson: string
   openMaps: string
+  destinationsTitle: string
   packagesTitle: string
   includes: string
   stops: string

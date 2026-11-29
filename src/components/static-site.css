@@ -1,0 +1,17 @@
+.static {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--page-padding);
+}
+
+.static-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-3);
+}
+
+.static-grid > .card {
+  width: 100%;
+}
