@@ -57,7 +57,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 
 ## Fase 7 — Deploy (M4)
 - [x] `vite.config.ts` dengan `base: './'`
-- [ ] Siapkan `.htaccess` (gzip/brotli, cache, MIME `.glb`)
+- [x] Siapkan `.htaccess` (gzip/brotli, cache, MIME `.glb`)
 - [ ] `npm run build`, upload isi `dist/` ke shared hosting
 - [ ] Uji di domain asli (desktop + HP)
 - [ ] Tulis README singkat: cara ganti konten dan model
@@ -107,3 +107,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 6, belum selesai:** uji pin dan scroll horizontal di Android dan iOS Safari perlu perangkat asli. Titik rawan: tinggi section memakai `vh`, sedangkan area pin memakai `svh`.
 - **Fase 6b, SEO:** judul, deskripsi, tag Open Graph, `favicon.svg`, dan `og.jpg` dibuat dari render sendiri. `og:image`, `og:url`, dan canonical baru muncul setelah `site.url` diisi domain asli. Teks asli dan foto masih menunggu data (dikerjakan lebih dulu atas persetujuan).
 - **Fase 7, base path:** `base: './'` sudah aktif. Build diuji dari subfolder `/liburan/`: model, decoder Draco, dan favicon termuat tanpa request gagal.
+- **Fase 7, .htaccess:** `public/.htaccess` mengatur MIME `.glb` dan `.wasm`, brotli atau gzip, serta cache (1 tahun untuk file ber-hash, 1 hari untuk model). Pola nama file sudah dicocokkan dengan hasil build, tetapi belum diuji di server Apache.
