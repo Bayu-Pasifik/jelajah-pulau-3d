@@ -43,7 +43,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Pasang semua model dan atur checkpoint kamera tiap destinasi
 
 ## Fase 6 — Mobile dan performa (M3)
-- [ ] `useIsMobile` dan fallback: pixel ratio 1.5, bayangan dimatikan, partikel dikurangi
+- [x] `useIsMobile` dan fallback: pixel ratio 1.5, bayangan dimatikan, partikel dikurangi
 - [ ] Uji pin + horizontal scroll di Android dan iOS Safari
 - [ ] Fallback tanpa WebGL (versi 2D statis)
 - [ ] Hormati `prefers-reduced-motion`
@@ -99,3 +99,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 5, peta utama:** disusun di kode dari `mapPosition` tiap pulau, dihubungkan jalur titik (`MapRoute`). Tidak ada GLB peta terpisah, agar ganti JSON tetap tanpa edit kode dan geometri tidak digandakan.
 - **Fase 5, export:** 5 GLB Draco, total 234 KB (terbesar Jodipan 64 KB), semua selebar 4 x 4 m, normals ikut, tanpa texture, kamera, atau lampu.
 - **Fase 5, pemasangan:** 5 model tampil tanpa error. Checkpoint Jodipan, Ijen, dan Pulau Merah disetel ulang; jalur kamera tidak menembus pulau (4.000 sampel). Dicek pada 1280 x 800, 390 x 844, dan 360 x 640. **Fase 5 (M2) selesai.**
+- **Fase 6, mobile:** `useIsMobile` membatasi pixel ratio 1,5 dan mematikan shadow map (terukur di emulasi HP; desktop tetap 2 dengan bayangan). Tidak ada sistem partikel, jadi tidak ada yang dikurangi.

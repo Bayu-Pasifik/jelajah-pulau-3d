@@ -1,6 +1,7 @@
 import { Canvas } from '@react-three/fiber'
 import { Suspense, useMemo } from 'react'
 import type { Section } from '../data/sections'
+import { useIsMobile } from '../hooks/useIsMobile'
 import { CameraRig } from './CameraRig'
 import { IslandBoundary } from './IslandBoundary'
 import { IslandModel } from './IslandModel'
@@ -14,7 +15,11 @@ const FOV = 40
 
 export function Scene({ sections }: { sections: Section[] }) {
   const fogColor = useMemo(() => token('cream'), [])
-  const destinations = sections.flatMap((section) => section.destination ?? [])
+  const destinations = useMemo(
+    () => sections.flatMap((section) => section.destination ?? []),
+    [sections],
+  )
+  const mobile = useIsMobile()
 
   return (
     <div
@@ -26,13 +31,13 @@ export function Scene({ sections }: { sections: Section[] }) {
         frameloop="demand"
         // No tone mapping, so materials stay close to the pastel palette.
         flat
-        dpr={[1, 2]}
-        shadows="percentage"
+        dpr={mobile ? [1, 1.5] : [1, 2]}
+        shadows={mobile ? false : 'percentage'}
         camera={{ fov: FOV }}
       >
         {/* CameraRig sets the fog range. */}
         <fog attach="fog" args={[fogColor]} />
-        <Lights />
+        <Lights shadows={!mobile} />
         <CameraRig sections={sections} />
         <MapMarkers sections={sections} />
         <MapRoute destinations={destinations} />
