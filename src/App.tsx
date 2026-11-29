@@ -2,6 +2,7 @@ import { DestinationSection } from './components/DestinationSection'
 import { Hero } from './components/Hero'
 import { LoadingScreen } from './components/LoadingScreen'
 import { MapSummary } from './components/MapSummary'
+import { PackagesSection } from './components/PackagesSection'
 import { PageSection } from './components/PageSection'
 import { content } from './data/content'
 import { buildSections, scrollableScreens, type Section } from './data/sections'
@@ -27,6 +28,8 @@ function sectionBody(section: Section, next: string) {
           />
         )
       )
+    case 'packages':
+      return <PackagesSection section={section} screens={SCREENS} />
     default:
       return null
   }

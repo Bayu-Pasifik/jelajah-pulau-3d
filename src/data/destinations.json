@@ -15,7 +15,10 @@
     "openHours": "Jam buka",
     "ticket": "Tiket",
     "perPerson": "/ orang",
-    "openMaps": "Lihat lokasi di Google Maps"
+    "openMaps": "Lihat lokasi di Google Maps",
+    "packagesTitle": "Paket wisata",
+    "includes": "Termasuk",
+    "stops": "Destinasi"
   },
   "destinations": [
     {

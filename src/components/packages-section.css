@@ -1,0 +1,40 @@
+.packages {
+  width: 100%;
+}
+
+/* `clip` rather than `hidden`, so focus never scrolls the row on its own. */
+.packages-viewport {
+  /* Cards slide out at the screen edge, not at the page padding. */
+  margin: 0 calc(-1 * var(--page-padding));
+  overflow-x: clip;
+}
+
+.packages-track {
+  display: flex;
+  gap: var(--space-3);
+  width: max-content;
+  margin: 0;
+  /* Room for the card shadows. */
+  padding: 0 var(--page-padding) var(--space-4);
+  list-style: none;
+}
+
+.packages-track li {
+  display: flex;
+  width: min(80vw, 420px);
+}
+
+.package {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.package > * {
+  margin: 0;
+}
+
+.package h3 {
+  font-size: var(--text-md);
+}

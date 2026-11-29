@@ -16,4 +16,9 @@
     justify-content: center;
     align-items: flex-start;
   }
+
+  /* The card row uses the full width, below the map. */
+  .section-packages .pin {
+    justify-content: flex-end;
+  }
 }
