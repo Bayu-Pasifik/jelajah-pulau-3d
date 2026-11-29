@@ -24,7 +24,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 ## Fase 3 — Scene dan kamera
 - [x] Tampilkan satu diorama dengan pencahayaan sesuai `STYLE.md`
 - [x] Buat `useScrollProgress` (0-1)
-- [ ] Buat `CameraRig` yang membaca checkpoint dan interpolasi dengan damping
+- [x] Buat `CameraRig` yang membaca checkpoint dan interpolasi dengan damping
 - [ ] Uji scroll satu destinasi: kamera masuk dan keluar tanpa patah
 - [ ] Loading screen dengan progress
 
@@ -86,3 +86,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 2, Draco:** decoder gltf disalin ke `public/draco/`, `src/three/loaders.ts` memakai path lokal (bukan CDN). **Fase 2 selesai.**
 - **Fase 3, scene:** Bromo tampil dengan cahaya hangat, bayangan PCF, fog, dan langit gradien. Bundle gzip: app 146 KB, three 187 KB.
 - **Fase 3, progress:** `src/hooks/useScrollProgress.ts` memakai ScrollTrigger dan mengembalikan ref 0-1 tanpa re-render React.
+- **Fase 3, kamera:** `CameraRig` membaca checkpoint dari `data/sections.ts`, easing `power2.inOut`, damping 0,1, lengkung naik, mundur otomatis di layar potret.

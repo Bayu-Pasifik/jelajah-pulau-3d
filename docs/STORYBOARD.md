@@ -37,7 +37,8 @@ Versi 1. Posisi kamera masih kasar dan akan disetel ulang setelah semua model te
 
 ## Gerak kamera
 
-- Dalam satu section destinasi: 35% awal untuk terbang masuk, 45% diam di checkpoint (teks tampil), 20% akhir mulai berpindah.
+- Kamera diam di checkpoint selama section ter-pin, ditambah 0,15 layar sebelum dan sesudahnya (teks tampil di fase ini).
+- Terbang ke destinasi berikutnya terjadi di sisa scroll antar dua section.
 - Perpindahan antar destinasi melengkung naik sedikit agar kamera tidak menembus pulau lain.
 - Easing `power2.inOut`, ditambah damping 0.1.
 - `prefers-reduced-motion`: tanpa terbang. Kamera pindah langsung saat layar memudar.
