@@ -56,7 +56,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [x] Tambah meta SEO, Open Graph, favicon
 
 ## Fase 7 — Deploy (M4)
-- [ ] `vite.config.ts` dengan `base: './'`
+- [x] `vite.config.ts` dengan `base: './'`
 - [ ] Siapkan `.htaccess` (gzip/brotli, cache, MIME `.glb`)
 - [ ] `npm run build`, upload isi `dist/` ke shared hosting
 - [ ] Uji di domain asli (desktop + HP)
@@ -106,3 +106,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 6, Lighthouse:** satu kali jalan mode mobile terhadap build lokal: Performance 84, Accessibility 100, FCP 2,6 s, TBT 180 ms, CLS 0. LCP 3,6 s masih di atas target PRD 3 s (tagline hero menunggu bundle 3D). Ulangi di domain asli.
 - **Fase 6, belum selesai:** uji pin dan scroll horizontal di Android dan iOS Safari perlu perangkat asli. Titik rawan: tinggi section memakai `vh`, sedangkan area pin memakai `svh`.
 - **Fase 6b, SEO:** judul, deskripsi, tag Open Graph, `favicon.svg`, dan `og.jpg` dibuat dari render sendiri. `og:image`, `og:url`, dan canonical baru muncul setelah `site.url` diisi domain asli. Teks asli dan foto masih menunggu data (dikerjakan lebih dulu atas persetujuan).
+- **Fase 7, base path:** `base: './'` sudah aktif. Build diuji dari subfolder `/liburan/`: model, decoder Draco, dan favicon termuat tanpa request gagal.
