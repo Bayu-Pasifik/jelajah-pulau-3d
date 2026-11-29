@@ -47,7 +47,7 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - [ ] Uji pin + horizontal scroll di Android dan iOS Safari
 - [x] Fallback tanpa WebGL (versi 2D statis)
 - [x] Hormati `prefers-reduced-motion`
-- [ ] Optimasi: lazy load model, kompres gambar WebP, cek bundle
+- [x] Optimasi: lazy load model, kompres gambar WebP, cek bundle
 - [ ] Lighthouse mobile: Performance minimal 70, Accessibility minimal 90
 
 ## Fase 6b — Konten asli
@@ -102,3 +102,4 @@ Kerjakan berurutan. Centang `[x]` setelah selesai dan uji. Jangan lompat fase.
 - **Fase 6, mobile:** `useIsMobile` membatasi pixel ratio 1,5 dan mematikan shadow map (terukur di emulasi HP; desktop tetap 2 dengan bayangan). Tidak ada sistem partikel, jadi tidak ada yang dikurangi.
 - **Fase 6, tanpa WebGL:** `StaticSite` menampilkan 5 destinasi, 3 paket, dan CTA tanpa canvas; juga dipakai bila scene 3D error. Diuji dengan WebGL diblokir.
 - **Fase 6, reduced motion:** kamera pindah langsung dengan fade 0,4 s saat ganti section, parallax dan stagger teks mati, lompat navigasi tanpa animasi. Geser paket tetap mengikuti scroll pengguna.
+- **Fase 6, optimasi:** kode 3D (beserta model) baru diunduh bila WebGL tersedia. Gzip: entry 73 KB, 3D 126 KB, three 187 KB. Kelima model tetap dimuat sekaligus karena hero menampilkan seluruh peta (total 234 KB). Belum ada gambar yang perlu dikompres.
